@@ -1,0 +1,5 @@
+venv/
+.env
+leads.db
+rapor.csv
+__pycache__/
